@@ -1,0 +1,5 @@
+[GlobalCache] Redis error: connect ECONNREFUSED 127.0.0.1:6379
+[GlobalCache] Redis error: connect ECONNREFUSED 127.0.0.1:6379
+[GlobalCache] Redis error: connect ECONNREFUSED 127.0.0.1:6379
+[GlobalCache] Redis error: connect ECONNREFUSED 127.0.0.1:6379
+[GlobalCache] Redis connection failed, falling back to memory cache

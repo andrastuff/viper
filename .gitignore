@@ -1,0 +1,95 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+guide
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+scripts/
+data_db/
+
+# Coverage
+lib-cov
+coverage
+*.lcov
+.nyc_output
+
+# Grunt
+.grunt
+
+# Dependencies
+bower_components
+node_modules/
+jspm_packages/
+
+# TypeScript
+typings/
+*.tsbuildinfo
+
+# Cache
+.npm
+.eslintcache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# REPL
+.node_repl_history
+
+# Packs
+*.tgz
+
+# Yarn
+.yarn-integrity
+
+# dotenv
+#.env
+.env.test
+
+# Build outputs
+.cache
+.next
+.nuxt
+dist
+.vuepress/dist
+
+# Serverless
+.serverless/
+
+# Others
+.fusebox/
+.dynamodb/
+.tern-port
+.DS_Store
+
+.env
+
+# ============================================================
+# Markdown Files (Except README.md)
+# ============================================================
+# Ignore all .md files in root and subdirectories
+*.md
+**/*.md
+
+# But keep README.md files at any level
+!README.md
+!readme.md
+!Readme.md
+
+# Keep VIPER identity document (used by greeting skill + general chat at runtime)
+!VIPER-IDENTITY.md
+
+# Keep documentation in src/ directory
+src/**/*.md
+
